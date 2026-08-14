@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Amba Chit Deobf",
+  "description": "Offline Deobfuscator Tool",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
